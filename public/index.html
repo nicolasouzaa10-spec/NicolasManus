@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111a">
+  <title>NicolasManus</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>
+        <strong>NicolasManus</strong>
+        <small>AI Workspace</small>
+      </div>
+    </div>
+
+    <button class="new-chat" onclick="clearChat()">+ Nova tarefa</button>
+
+    <div class="side-label">SUA EQUIPE</div>
+    <div class="agent">◈ Nicolas Manager</div>
+    <div class="agent">⌕ Nicolas Research</div>
+    <div class="agent">▤ Nicolas Analyst</div>
+    <div class="agent">⌘ Nicolas Coder</div>
+
+    <div class="side-bottom">
+      <div id="connection">Verificando IA...</div>
+      <small>Versão 0.1.0</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header>
+      <div>
+        <strong>Área de trabalho</strong>
+        <small>Seu assistente inteligente local</small>
+      </div>
+      <span class="status"><i></i> Sistema local</span>
+    </header>
+
+    <section class="workspace">
+      <div class="welcome" id="welcome">
+        <div class="welcome-logo">✳</div>
+        <h1>Olá! Sou o NicolasManus.</h1>
+        <p>Qual tarefa vamos realizar hoje?</p>
+
+        <div class="suggestions">
+          <button onclick="suggest('Analise uma ideia de projeto e crie um plano.')">Analisar uma ideia</button>
+          <button onclick="suggest('Me ajude a desenvolver um projeto em JavaScript.')">Desenvolver um projeto</button>
+          <button onclick="suggest('Explique como organizar uma pesquisa.')">Organizar uma pesquisa</button>
+        </div>
+      </div>
+
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <footer>
+      <div class="composer">
+        <textarea id="prompt" rows="2" placeholder="Descreva a tarefa que deseja realizar..."></textarea>
+        <div class="composer-bottom">
+          <span>IA local · Nicolas Manager + 3 agentes</span>
+          <button id="send" onclick="sendMessage()">Executar ↗</button>
+        </div>
+      </div>
+      <small class="disclaimer">O NicolasManus está em desenvolvimento. Confira as respostas antes de utilizar.</small>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
